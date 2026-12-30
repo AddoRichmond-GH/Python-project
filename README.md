@@ -1,50 +1,39 @@
+# Python Programming Exercises
+
+A beginner repository for practising Python syntax, control flow, input handling, and problem-solving as part of my programming foundations.
+
+## Learning Goals
+
+- Use conditional statements to make decisions.
+- Practise Python `match`/`case` control flow.
+- Work with variables, basic data types, and formatted output.
+- Build confidence before applying Python to scripting and cybersecurity exercises.
+
+## Repository Contents
+
+- `py-club.py` — a collection of early control-flow and programming exercises.
+
+## Run
+
+Install Python 3, clone the repository, and enter the project directory:
+
+```bash
+git clone https://github.com/AddoRichmond-GH/Python-project.git
+cd Python-project
 python3 --version
-2. Clone the Repository
-git clone https://github.com/AddoRichmond-rgb/Python-project.git
-3. Navigate to the Project
-cd python-control-flow-practice
-4. Run the Python Program
-python py-club.py
-🎯 Learning Objectives
+```
 
-The main objective of this project is to build a strong foundation in Python programming and logical problem-solving.
+The current `py-club.py` file contains an unfinished `match` statement. Complete that exercise before attempting to run the entire file; it is retained as a learning-in-progress artifact rather than presented as a finished application.
 
-Through these exercises, I practiced:
+## Planned Improvements
 
-Making decisions using conditional statements
-Handling user input
-Working with different data types
-Performing calculations
-Building simple rule-based programs
-Using Python's match-case structure
-Formatting program output
-🔍 Future Improvements
+- Complete and separate individual exercises.
+- Add reusable functions and input validation.
+- Add tests for completed exercises.
+- Organize exercises by Python topic.
+- Build selected exercises into small practical utilities.
 
-Planned improvements include:
+## Author
 
-Separating individual exercises into different Python files
-Creating reusable functions
-Adding input validation
-Improving error handling
-Adding automated tests
-Improving code organization
-Converting selected exercises into practical applications
-🚀 Future Applications
-
-The Python fundamentals developed through this project will serve as a foundation for more advanced projects involving:
-
-Cybersecurity automation
-Network security
-Log analysis
-Vulnerability assessment
-Security monitoring
-API development
-Security scripting
-👨🏾‍💻 Author
-
-Richmond Addo
-
-BSc Cybersecurity Student
-University of Mines and Technology (UMaT), Ghana
-
-This repository represents part of my progression in Python programming and my broader journey toward cybersecurity and security automation.
+Richmond Addo  
+BSc Cybersecurity Student, University of Mines and Technology (UMaT), Ghana
